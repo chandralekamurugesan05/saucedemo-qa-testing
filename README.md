@@ -6,11 +6,17 @@ Manual testing of the SauceDemo practice website (saucedemo.com).
 Login, logout, products (sorting, details), cart, checkout
 
 ## Tools
-Microsoft Excel (test cases), Postman (API testing, planned), Jira (bug tracking, planned)
+Microsoft Excel / Google Sheets (test cases and bug reports)
 
 ## Files
-- SauceDemo_Test_Cases.xlsx: 20 test cases with steps, expected result, actual result and status
-- Bug Reports sheet: defects found, with steps to reproduce and severity
+- SauceDemo_TestCases.xlsx: 20 test cases with steps, expected result, actual result and status. It also has a Bug Reports sheet and a Summary sheet.
+- BUG01_problem_user_images.png: screenshot of the defect found
 
 ## Test Summary
-Will be updated after test execution.
+- Total test cases: 20
+- Passed: 19
+- Failed: 1
+- Bugs reported: 1
+
+## Bug Found
+BUG01 (TC20): With problem_user, all products show the same dog image instead of their own product images. Severity: Medium.
